@@ -7,12 +7,13 @@
 
 ## Ссылки
 
-|                                 |                                              |
-| ------------------------------- | -------------------------------------------- |
-| Приложение                      | https://kashapov.github.io/rss-team-store/   |
-| Репозиторий                     | https://github.com/kashapov/rss-team-store   |
-| Доска задач                     | https://github.com/users/kashapov/projects/3 |
-| **Интервью, кандидат KsArT-IT** | -                                            |
+|                                 |                                                                                        |
+| ------------------------------- | -------------------------------------------------------------------------------------- |
+| Приложение                      | https://kashapov.github.io/rss-team-store/                                             |
+| Репозиторий                     | https://github.com/kashapov/rss-team-store                                             |
+| Доска задач                     | https://github.com/users/kashapov/projects/3                                           |
+| **Интервью, кандидат KsArT-IT** | [Youtube](https://youtu.be/dAVdmpz2rXg)                                                |
+|                                 | [Google drive](https://drive.google.com/file/d/1sT9ZR2gFiRUBoEnc_KxVXlwNwFCVqI5v/view) |
 
 ## Что делает приложение
 

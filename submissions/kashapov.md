@@ -7,12 +7,12 @@
 
 ## Ссылки
 
-| | |
-| --- | --- |
-| Приложение | https://kashapov.github.io/rss-team-store/ |
-| Репозиторий | https://github.com/kashapov/rss-team-store |
-| Доска задач | https://github.com/users/kashapov/projects/3 |
-| **Интервью, кандидат kashapov** | - |
+|                                 |                                              |
+| ------------------------------- | -------------------------------------------- |
+| Приложение                      | https://kashapov.github.io/rss-team-store/   |
+| Репозиторий                     | https://github.com/kashapov/rss-team-store   |
+| Доска задач                     | https://github.com/users/kashapov/projects/3 |
+| **Интервью, кандидат kashapov** | -                                            |
 
 ## Что делает приложение
 
@@ -27,14 +27,14 @@
 
 ## Мои задачи
 
-| Задача | PR | Что сделано |
-| --- | --- | --- |
-| [#2](https://github.com/kashapov/rss-team-store/issues/2) README | [#24](https://github.com/kashapov/rss-team-store/pull/24) | стек, запуск, правила Git (ветки, PR, merge) |
-| [#4](https://github.com/kashapov/rss-team-store/issues/4) Данные товаров | [#26](https://github.com/kashapov/rss-team-store/pull/26) | список игр, категории, иконки категорий |
-| [#5](https://github.com/kashapov/rss-team-store/issues/5) Каталог | [#30](https://github.com/kashapov/rss-team-store/pull/30) | карточки товаров, «В корзину», `formatPrice` |
-| [#7](https://github.com/kashapov/rss-team-store/issues/7) Деплой | [#32](https://github.com/kashapov/rss-team-store/pull/32) | GitHub Pages через Actions при push в `main` |
-| [#8](https://github.com/kashapov/rss-team-store/issues/8) Фильтры | [#37](https://github.com/kashapov/rss-team-store/pull/37) | поиск, категория, цена, сортировка; чистая `filterAndSortProducts` + тесты |
-| [#17](https://github.com/kashapov/rss-team-store/issues/17) «О нас» | [#41](https://github.com/kashapov/rss-team-store/pull/41) | описание магазина и вклад команды (общий PR; структура и свой блок) |
+| Задача                                                                   | PR                                                        | Что сделано                                                                |
+| ------------------------------------------------------------------------ | --------------------------------------------------------- | -------------------------------------------------------------------------- |
+| [#2](https://github.com/kashapov/rss-team-store/issues/2) README         | [#24](https://github.com/kashapov/rss-team-store/pull/24) | стек, запуск, правила Git (ветки, PR, merge)                               |
+| [#4](https://github.com/kashapov/rss-team-store/issues/4) Данные товаров | [#26](https://github.com/kashapov/rss-team-store/pull/26) | список игр, категории, иконки категорий                                    |
+| [#5](https://github.com/kashapov/rss-team-store/issues/5) Каталог        | [#30](https://github.com/kashapov/rss-team-store/pull/30) | карточки товаров, «В корзину», `formatPrice`                               |
+| [#7](https://github.com/kashapov/rss-team-store/issues/7) Деплой         | [#32](https://github.com/kashapov/rss-team-store/pull/32) | GitHub Pages через Actions при push в `main`                               |
+| [#8](https://github.com/kashapov/rss-team-store/issues/8) Фильтры        | [#37](https://github.com/kashapov/rss-team-store/pull/37) | поиск, категория, цена, сортировка; чистая `filterAndSortProducts` + тесты |
+| [#17](https://github.com/kashapov/rss-team-store/issues/17) «О нас»      | [#41](https://github.com/kashapov/rss-team-store/pull/41) | описание магазина и вклад команды (общий PR; структура и свой блок)        |
 
 Также ревьюил PR напарника: корзина, промокод, счётчик, localStorage.
 

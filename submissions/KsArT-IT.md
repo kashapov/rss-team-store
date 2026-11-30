@@ -7,12 +7,12 @@
 
 ## Ссылки
 
-| | |
-|---|---|
-| Приложение | https://kashapov.github.io/rss-team-store/ |
-| Репозиторий | https://github.com/kashapov/rss-team-store |
-| Доска задач | https://github.com/users/kashapov/projects/3 |
-| **Интервью, кандидат KsArT-IT** | - |
+|                                 |                                              |
+| ------------------------------- | -------------------------------------------- |
+| Приложение                      | https://kashapov.github.io/rss-team-store/   |
+| Репозиторий                     | https://github.com/kashapov/rss-team-store   |
+| Доска задач                     | https://github.com/users/kashapov/projects/3 |
+| **Интервью, кандидат KsArT-IT** | -                                            |
 
 ## Что делает приложение
 
@@ -27,17 +27,17 @@
 
 ## Мои задачи
 
-| Задача | PR | Что сделано |
-|---|---|---|
-| [#1](https://github.com/kashapov/rss-team-store/issues/1) Каркас проекта | [#23](https://github.com/kashapov/rss-team-store/pull/23) | Vite vanilla-ts, Vitest, Prettier, `.editorconfig`, `.gitattributes` |
-| [#10](https://github.com/kashapov/rss-team-store/issues/10) CI | [#25](https://github.com/kashapov/rss-team-store/pull/25) | workflow на каждый PR: `npm ci`, проверка форматирования, сборка, тесты |
-| [#3](https://github.com/kashapov/rss-team-store/issues/3) Навигация и «О нас» | [#27](https://github.com/kashapov/rss-team-store/pull/27) | роутинг на хэшах (`#/about`, `#/catalog`, `#/cart`), контракт экранов, структура `core / state / ui / data / types` |
-| [#6](https://github.com/kashapov/rss-team-store/issues/6) Корзина | [#28](https://github.com/kashapov/rss-team-store/pull/28), [#31](https://github.com/kashapov/rss-team-store/pull/31) | добавление (повтор увеличивает количество), + / −, удаление, `calculateCartTotals` → сумма, скидка, итог |
-| [#34](https://github.com/kashapov/rss-team-store/issues/34) Цена за штуку | [#35](https://github.com/kashapov/rss-team-store/pull/35) | цена за единицу в строке корзины |
-| [#9](https://github.com/kashapov/rss-team-store/issues/9) Промокод | [#36](https://github.com/kashapov/rss-team-store/pull/36) | `SALE10`, нормализация кода, скидка с округлением; повторный ввод скидку не накапливает |
-| [#38](https://github.com/kashapov/rss-team-store/issues/38) UX промокода | [#39](https://github.com/kashapov/rss-team-store/pull/39) | процент скидки, отмена кода, сообщение «уже применён» |
-| [#33](https://github.com/kashapov/rss-team-store/issues/33) Счётчик в навигации | [#40](https://github.com/kashapov/rss-team-store/pull/40) | подписка на изменения корзины |
-| [#29](https://github.com/kashapov/rss-team-store/issues/29) Сохранение корзины | [#42](https://github.com/kashapov/rss-team-store/pull/42) | `localStorage`, разбор и проверка сохранённых данных, очистка неизвестных товаров |
+| Задача                                                                          | PR                                                                                                                   | Что сделано                                                                                                         |
+| ------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| [#1](https://github.com/kashapov/rss-team-store/issues/1) Каркас проекта        | [#23](https://github.com/kashapov/rss-team-store/pull/23)                                                            | Vite vanilla-ts, Vitest, Prettier, `.editorconfig`, `.gitattributes`                                                |
+| [#10](https://github.com/kashapov/rss-team-store/issues/10) CI                  | [#25](https://github.com/kashapov/rss-team-store/pull/25)                                                            | workflow на каждый PR: `npm ci`, проверка форматирования, сборка, тесты                                             |
+| [#3](https://github.com/kashapov/rss-team-store/issues/3) Навигация и «О нас»   | [#27](https://github.com/kashapov/rss-team-store/pull/27)                                                            | роутинг на хэшах (`#/about`, `#/catalog`, `#/cart`), контракт экранов, структура `core / state / ui / data / types` |
+| [#6](https://github.com/kashapov/rss-team-store/issues/6) Корзина               | [#28](https://github.com/kashapov/rss-team-store/pull/28), [#31](https://github.com/kashapov/rss-team-store/pull/31) | добавление (повтор увеличивает количество), + / −, удаление, `calculateCartTotals` → сумма, скидка, итог            |
+| [#34](https://github.com/kashapov/rss-team-store/issues/34) Цена за штуку       | [#35](https://github.com/kashapov/rss-team-store/pull/35)                                                            | цена за единицу в строке корзины                                                                                    |
+| [#9](https://github.com/kashapov/rss-team-store/issues/9) Промокод              | [#36](https://github.com/kashapov/rss-team-store/pull/36)                                                            | `SALE10`, нормализация кода, скидка с округлением; повторный ввод скидку не накапливает                             |
+| [#38](https://github.com/kashapov/rss-team-store/issues/38) UX промокода        | [#39](https://github.com/kashapov/rss-team-store/pull/39)                                                            | процент скидки, отмена кода, сообщение «уже применён»                                                               |
+| [#33](https://github.com/kashapov/rss-team-store/issues/33) Счётчик в навигации | [#40](https://github.com/kashapov/rss-team-store/pull/40)                                                            | подписка на изменения корзины                                                                                       |
+| [#29](https://github.com/kashapov/rss-team-store/issues/29) Сохранение корзины  | [#42](https://github.com/kashapov/rss-team-store/pull/42)                                                            | `localStorage`, разбор и проверка сохранённых данных, очистка неизвестных товаров                                   |
 
 Логика вынесена в чистые функции в `src/core` и покрыта unit-тестами (`*.test.ts` рядом с кодом).
 
